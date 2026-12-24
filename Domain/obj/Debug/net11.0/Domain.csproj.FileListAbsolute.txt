@@ -1,0 +1,12 @@
+C:\Users\2026\Desktop\EventBooking\Domain\bin\Debug\net11.0\Domain.deps.json
+C:\Users\2026\Desktop\EventBooking\Domain\bin\Debug\net11.0\Domain.dll
+C:\Users\2026\Desktop\EventBooking\Domain\bin\Debug\net11.0\Domain.pdb
+C:\Users\2026\Desktop\EventBooking\Domain\obj\Debug\net11.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2026\Desktop\EventBooking\Domain\obj\Debug\net11.0\Domain.AssemblyInfoInputs.cache
+C:\Users\2026\Desktop\EventBooking\Domain\obj\Debug\net11.0\Domain.AssemblyInfo.cs
+C:\Users\2026\Desktop\EventBooking\Domain\obj\Debug\net11.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\2026\Desktop\EventBooking\Domain\obj\Debug\net11.0\Domain.dll
+C:\Users\2026\Desktop\EventBooking\Domain\obj\Debug\net11.0\refint\Domain.dll
+C:\Users\2026\Desktop\EventBooking\Domain\obj\Debug\net11.0\Domain.pdb
+C:\Users\2026\Desktop\EventBooking\Domain\obj\Debug\net11.0\ref\Domain.dll
+C:\Users\2026\Desktop\EventBooking\Domain\obj\Debug\net11.0\Domain.csproj.Up2Date
